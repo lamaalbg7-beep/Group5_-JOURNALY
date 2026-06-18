@@ -9,9 +9,12 @@
     <h1>My Notes</h1>
     {% for note in notes %}
     <h3>{{ note["title"] }}</h3>
+    <p>{{ note["emoji"] }}</p>
+    <p>Tag: {{ note["tag_name"] }}</p>
     <p>{{ note["content"] }}</p>
+    <a href="/edit_note/{{ note['id'] }}">Edit</a>
+    <a href="/delete_note/{{ note['id'] }}">Delete</a>
     <hr>
     {% endfor %}
-    
 </body>
 </html>

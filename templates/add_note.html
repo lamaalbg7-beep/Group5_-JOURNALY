@@ -10,7 +10,23 @@
     <form method="post" action="/add_note">
     <input type="text" name="title" placeholder="Title">
     <br><br>
+    <label>Mood:</label>
+<select name="mood_id">
+    <option value="1">😊 Happy</option>
+    <option value="2">😌 Calm</option>
+    <option value="3">😔 Sad</option>
+    <option value="4">😤 Frustrated</option>
+</select>
+<br><br>
+<label>Tag:</label>
 
+<select name="tag_id">
+    <option value="1">Study</option>
+    <option value="2">Work</option>
+    <option value="3">Personal</option>
+</select>
+
+<br><br>
     <textarea name="content" placeholder="Write your note"></textarea>
     <br><br>
 
