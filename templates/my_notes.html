@@ -7,11 +7,30 @@
 </head>
 <body>
     <h1>My Notes</h1>
+<form method="GET">
+    <input type="text"
+           name="search"
+           placeholder="Search notes">
+    <select name="mood">
+        <option value="">All Moods</option>
+        <option value="1">😊 Happy</option>
+        <option value="2">😌 Calm</option>
+        <option value="3">😔 Sad</option>
+        <option value="4">😤 Frustrated</option>
+    </select>
+    <button type="submit">Search / Filter</button>
+</form>
+<br>
     {% for note in notes %}
     <h3>{{ note["title"] }}</h3>
     <p>{{ note["emoji"] }}</p>
     <p>Tag: {{ note["tag_name"] }}</p>
     <p>{{ note["content"] }}</p>
+    {% if note["filename"]%}
+    <p>Attachment:
+    <a href="/static/uploads/{{ note['filename'] }}">
+        {{note['filename']}}</a>
+    {% endif %}
     <a href="/edit_note/{{ note['id'] }}">Edit</a>
     <a href="/delete_note/{{ note['id'] }}">Delete</a>
     <hr>

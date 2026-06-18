@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mood Statistics</title>
+</head>
+<body>
+<h1>Mood Statistics</h1>
+{% for mood in stats %}
+<p> {{ mood["emoji"] }}
+    {{ mood["name"] }}:
+    {{ mood["total"] }} </p>
+
+{% endfor %}
+</body>
+</html>
