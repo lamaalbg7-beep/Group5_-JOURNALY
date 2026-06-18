@@ -4,8 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Notes</title>
+    <link rel="stylesheet" href="static/my_notes.css">
 </head>
 <body>
+        <nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">Journaly</div>
+        
+        <ul class="nav-links">
+            <li><a href="#">Who are we</a></li>
+            <li><a href="login.html" class="nav-btn">New accont</a></li>
+        </ul>
+    </div>
+</nav>
     <h1>My Notes</h1>
     {% for note in notes %}
     <h3>{{ note["title"] }}</h3>

@@ -1,0 +1,107 @@
+/* ==========================================================================
+   1. الإعدادات العامة والخلفية (كل شيء جهة اليسار)
+   ========================================================================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8; /* أزرق فاتح جداً مريح للعين */
+    color: #1a2a3a;
+    margin: 0;
+    padding: 0;
+    direction: ltr;            /* توجيه الصفحة بالكامل من اليسار لليمين */
+    text-align: left;         /* محاذاة كل النصوص لليسار */
+}
+
+/* ==========================================================================
+   2. ستايل شريط التنقل (Navbar)
+   ========================================================================== */
+.navbar {
+    background-color: #1e3a8a; /* أزرق كحلي داكن */
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; /* توزيع اللوغو على اليسار والأزرار على اليمين */
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #93c5fd; /* أزرق فاتح ناعم للروابط */
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+/* زر الحساب الجديد */
+.nav-btn {
+    background-color: #2563eb; /* أزرق ملكي حيوي */
+    color: #ffffff !important;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease !important;
+}
+
+.nav-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* ==========================================================================
+   3. حاوية المحتوى الرئيسي والعناوين
+   ========================================================================== */
+/* ستايل مخصص للعنوان الرئيسي ليكون منسقاً داخل الصفحة */
+h1 {
+    max-width: 800px;
+    margin: 40px auto 20px auto;
+    padding: 0 20px;
+    color: #1e3a8a; /* أزرق كحلي */
+    font-size: 2.2rem;
+}
+
+/* ستايل كروت الملاحظات الناتجة عن الـ Loop */
+h3 {
+    max-width: 800px;
+    margin: 25px auto 5px auto;
+    padding: 0 20px;
+    color: #1d4ed8; /* أزرق متوسط */
+    font-size: 1.4rem;
+}
+
+p {
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    padding: 0 20px;
+    color: #334155;
+    line-height: 1.6;
+}
+
+/* تخصيص الخط الفاصل ليصبح ناعماً وبلون أزرق خفيف */
+hr {
+    max-width: 800px;
+    margin: 20px auto;
+    border: 0;
+    border-top: 1px solid #cbd5e1; /* خط رمادي/أزرق ناعم يفصل بين الملاحظات */
+}

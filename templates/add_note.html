@@ -4,9 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Add Note</title>
+    <link rel="stylesheet" href="static/add_note.css">
+
 </head>
 <body>
+        <nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">Journaly</div>
+        
+        <ul class="nav-links">
+             <li><a href="who_are_we.html" class="nav-link">Who are we</a></li>
+            <li><a href="login.html" class="nav-btn">New accont</a></li>
+        </ul>
+    </div>
+</nav>
     <h1>Add New Note</h1>
+   <div class="text-box">
     <form method="post" action="/add_note">
     <input type="text" name="title" placeholder="Title">
     <br><br>
@@ -16,5 +29,6 @@
 
     <button type="submit">Save Note</button>
     </form>
+    </div> 
 </body>
 </html>

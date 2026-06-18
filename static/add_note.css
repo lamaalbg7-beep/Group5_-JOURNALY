@@ -1,0 +1,157 @@
+/* ==========================================================================
+   1. الإعدادات العامة والخلفية (كل شيء جهة اليسار)
+   ========================================================================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8; /* أزرق فاتح جداً مريح للعين */
+    color: #1a2a3a;
+    margin: 0;
+    padding: 0;
+    direction: ltr;            /* توجيه الصفحة بالكامل من اليسار لليمين */
+    text-align: left;         /* محاذاة كل النصوص ليسار الشاشة */
+}
+
+/* ==========================================================================
+   2. ستايل شريط التنقل (Navbar) - متناسق مع بقية الصفحات
+   ========================================================================== */
+.navbar {
+    background-color: #1e3a8a; /* أزرق كحلي داكن */
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; /* اللوغو يسار، الأزرار يمين */
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #93c5fd; /* أزرق فاتح ناعم للروابط */
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+.nav-btn {
+    background-color: #2563eb; /* أزرق ملكي حيوي */
+    color: #ffffff !important;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease !important;
+}
+
+.nav-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* ==========================================================================
+   3. العنوان الرئيسي لصفحة إضافة ملاحظة
+   ========================================================================== */
+h1 {
+    max-width: 600px;
+    margin: 40px auto 10px auto;
+    padding: 0 20px;
+    color: #1e3a8a; /* أزرق كحلي */
+    font-size: 2.2rem;
+    box-sizing: border-box;
+}
+
+/* ==========================================================================
+   4. ستايل صندوق إضافة الملاحظة (Form Container)
+   ========================================================================== */
+.text-box {
+    background-color: #ffffff;
+    max-width: 600px; /* مساحة أعرض قليلاً لتناسب كتابة الملاحظات */
+    margin: 20px auto 50px auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(37, 99, 235, 0.08); /* ظل ناعم مائل للأزرق */
+    border-left: 6px solid #2563eb; /* خط جمالي أزرق ملكي جهة اليسار */
+    box-sizing: border-box;
+}
+
+/* ستايل حقل العنوان (Title) */
+.text-box input[type="text"] {
+    width: 100%;
+    padding: 12px 16px;
+    box-sizing: border-box;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: #f8fafc;
+    color: #334155;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* ستايل صندوق نص الملاحظة (Textarea) */
+.text-box textarea {
+    width: 100%;
+    height: 200px; /* تحديد ارتفاع مناسب ومريح للكتابة */
+    padding: 14px 16px;
+    box-sizing: border-box;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: #f8fafc;
+    color: #334155;
+    font-family: inherit; /* ليرث نفس نوع الخط المختار للموقع */
+    font-size: 1rem;
+    resize: vertical; /* يسمح للمستخدم بتكبير الصندوق عمودياً فقط ليحافظ على التنسيق */
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* تأثير التركيز عند الضغط داخل الحقول (Focus) */
+.text-box input[type="text"]:focus,
+.text-box textarea:focus {
+    outline: none;
+    border-color: #3b82f6; /* يتحول السور للأزرق الحيوي */
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15); /* إضاءة زرقاء خفيفة */
+    background-color: #ffffff;
+}
+
+/* ستايل زر حفظ الملاحظة (Save Note) */
+.text-box button {
+    width: 100%;
+    background-color: #2563eb; /* أزرق ملكي */
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+/* تأثير عند تمرير الماوس والضغط على زر الحفظ */
+.text-box button:hover {
+    background-color: #1d4ed8;
+}
+
+.text-box button:active {
+    transform: scale(0.99); /* تأثير ضغطة خفيفة للزر */
+}

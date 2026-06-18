@@ -1,0 +1,198 @@
+/* ==========================================================================
+   1. إعدادات الخطوط والملء الأساسية (Reset & Base Styles)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* خط مريح وعصري للقراءة */
+}
+
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); /* خلفية متدرجة هادئة */
+    display: flex;
+    justify-content: center; /* توسيط النموذج أفقياً */
+    align-items: center;     /* توسيط النموذج عمودياً */
+    min-height: 100vh;       /* ملء الشاشة بالكامل */
+}
+
+/* ==========================================================================
+   2. حاوية نموذج تسجيل الدخول (Login Card Container)
+   ========================================================================== */
+.login-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;     /* زوايا دائرية ناعمة */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1); /* ظل خفيف لإعطاء عمق للمربع */
+    width: 100%;
+    max-width: 400px;        /* الحد الأقصى لعرض المربع لضمان التناسق */
+}
+
+/* العنوان الرئيسي */
+ h1 {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #182868;
+    font-size: 35px;
+}
+
+/* ==========================================================================
+   3. مجموعات المدخلات (Input Groups)
+   ========================================================================== */
+.input-group {
+    margin-bottom: 20px;     /* مسافة بين كل حقل والآخر */
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #666666;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease; /* حركة ناعمة عند الضغط على الحقل */
+    outline: none;
+}
+
+/* تأثير عند الضغط على حقل الإدخال (Focus) */
+.input-group input:focus {
+    border-color: #4a90e2;    /* تغيير لون الحدود للأزرق */
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2); /* توهج أزرق خفيف حول الحقل */
+}
+
+/* ==========================================================================
+   4. زر تسجيل الدخول (Submit Button)
+   ========================================================================== */
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #4a90e2; /* اللون الأزرق الأساسي للزر */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* حركة ناعمة عند تمرير الماوس */
+    margin-top: 10px;
+}
+
+/* تأثير عند تمرير الماوس فوق الزر (Hover) */
+.login-btn:hover {
+    background-color: #357abd; /* درجة أغمق من الأزرق عند التمرير */
+}
+
+/* تأثير عند الضغط الفعلي على الزر (Active) */
+.login-btn:active {
+    transform: scale(0.98);    /* تصغير حجم الزر بشكل غير ملحوظ لإعطاء إيحاء بالضغط */
+}
+
+/* ==========================================================================
+   5. الروابط الإضافية (Links - نسيت كلمة المرور / إنشاء حساب)
+   ========================================================================== */
+.extra-links {
+    display: flex;
+    justify-content: space-between; /* توزيع الروابط على الأطراف */
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.extra-links a {
+    color: #4a90e2;
+    text-decoration: none;    /* إزالة الخط السفلي الافتراضي للروابط */
+    transition: color 0.2s ease;
+}
+
+.extra-links a:hover {
+    text-decoration: underline; /* إظهار الخط السفلي فقط عند تمرير الماوس */
+    color: #23527c;
+}
+
+/* ==========================================================================
+   6. شريط التنقل العلوي (Navbar Styles)
+   ========================================================================== */
+.navbar {
+    width: 100%;
+    background-color: #112b4e; /* لون خلفية الشريط بيضاء */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); /* ظل خفيف أسفل الشريط */
+    position: fixed; /* تثبيت الشريط في أعلى الشاشة أثناء التمرير */
+    top: 0;
+    left: 0;
+    z-index: 1000; /* لضمان ظهور الشريط فوق أي عنصر آخر */
+}
+
+.nav-container {
+    max-width: 1200px; /* أقصى عرض لمحتوى الشريط */
+    margin: 0 auto; /* لتوسيط المحتوى في الشاشة الكبيرة */
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between; /* دفع الشعار لطرف والروابط للطرف الآخر */
+    align-items: center; /* توسيط العناصر عمودياً */
+}
+
+/* تصميم الشعار */
+.navbar .logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #4a90e2; /* نفس اللون الأزرق الخاص بصفحة الدخول */
+}
+
+/* قائمة الروابط */
+.nav-links {
+    list-style: none; /* إزالة النقط الافتراضية من القائمة */
+    display: flex;
+    gap: 20px; /* مسافة بين الروابط */
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555555;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* تأثير عند تمرير الماوس فوق الروابط */
+.nav-links a:hover {
+    color: #4a90e2; 
+}
+
+/* تصميم خاص لزر "تسجيل جديد" داخل الشريط */
+.nav-links .nav-btn {
+    background-color: #4a90e2;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links .nav-btn:hover {
+    background-color: #357abd;
+    color: white;
+}
+
+.text-box {
+    /* 1. تحديد الإطار: السُمك (2px)، الشكل (solid يعني خط مستمر)، اللون (أزرق) */
+    border: 2px solid #112b4e; 
+    
+    /* 2. إضافة مسافة (حشو) بين الكلام والإطار لكي لا يلتصق النص بالحدود */
+    padding: 50px; 
+    
+    /* 3. جعل زوايا الإطار دائرية ناعمة (اختياري) */
+    border-radius: 8px; 
+    
+    /* 4. تحديد عرض الصندوق لكي لا يمتد على كامل الشاشة */
+    display: inline-block; /* يجعل الإطار على مقاس الكلام تماماً */
+    
+    /* لون الخط */
+    color: #333;
+    font-size: 18px;
+}
