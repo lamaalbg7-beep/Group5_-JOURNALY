@@ -19,14 +19,36 @@
     </div>
 </nav>
     <h1>Add New Note</h1>
+<<<<<<< HEAD
    <div class="text-box">
     <form method="post" action="/add_note">
+=======
+    <form method="post" action="/add_note" enctype="multipart/form-data">
+>>>>>>> 60f50e2177ff8fcc1b53247e835922263244a5cb
     <input type="text" name="title" placeholder="Title">
     <br><br>
+    <label>Mood:</label>
+<select name="mood_id">
+    <option value="1">😊 Happy</option>
+    <option value="2">😌 Calm</option>
+    <option value="3">😔 Sad</option>
+    <option value="4">😤 Frustrated</option>
+</select>
+<br><br>
+<label>Tag:</label>
 
+<select name="tag_id">
+    <option value="1">Study</option>
+    <option value="2">Work</option>
+    <option value="3">Personal</option>
+</select>
+
+<br><br>
     <textarea name="content" placeholder="Write your note"></textarea>
     <br><br>
-
+    <label>Attachment:</label>
+    <input type="file" name="attachment">
+    <br><br>
     <button type="submit">Save Note</button>
     </form>
     </div> 
